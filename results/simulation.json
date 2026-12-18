@@ -1,0 +1,28 @@
+{
+  "mode": "simulation",
+  "connections": 4,
+  "invalid_rows": 0,
+  "results": {
+    "evaluated": 4
+  },
+  "events": {
+    "smb1": 3,
+    "transaction_family_mismatch": 1,
+    "compression": 1,
+    "compression_size_overflow": 1
+  },
+  "actions": {},
+  "alerts": {
+    "CVE-2017-0144": 1,
+    "CVE-2020-0796": 1
+  },
+  "levels": {
+    "INFO": 2,
+    "HIGH": 2
+  },
+  "reasons": {
+    "CVE-2017-0144": 1,
+    "CVE-2020-0796": 1
+  },
+  "source_count": 1
+}

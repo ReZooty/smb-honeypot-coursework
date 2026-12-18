@@ -1,0 +1,18 @@
+{
+  "mode": "pcap",
+  "connections": 306,
+  "invalid_rows": 0,
+  "results": {
+    "complete": 90,
+    "partial": 216
+  },
+  "events": {
+    "smb1": 8108,
+    "transaction_family_mismatch": 195
+  },
+  "actions": {},
+  "alerts": {
+    "CVE-2017-0144": 13
+  },
+  "source_count": 3
+}

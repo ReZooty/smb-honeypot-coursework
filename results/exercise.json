@@ -1,0 +1,51 @@
+{
+  "mode": "live",
+  "connections": 8,
+  "invalid_rows": 0,
+  "results": {
+    "done": 8
+  },
+  "events": {
+    "offer": 8,
+    "session": 8,
+    "tree": 10,
+    "create": 10,
+    "read": 11,
+    "close": 10,
+    "disconnect": 10,
+    "logoff": 8,
+    "write": 1,
+    "set_info": 2
+  },
+  "actions": {
+    "negotiate": 8,
+    "guest": 8,
+    "tree_public": 8,
+    "open_budget": 7,
+    "read_budget": 8,
+    "close": 10,
+    "disconnect": 10,
+    "logoff": 8,
+    "open_file": 3,
+    "read_file": 3,
+    "tree_archive": 1,
+    "tree_projects": 1,
+    "write_budget_denied": 1,
+    "rename_denied": 1,
+    "delete_denied": 1
+  },
+  "alerts": {},
+  "levels": {
+    "INFO": 5,
+    "MEDIUM": 2,
+    "HIGH": 1
+  },
+  "reasons": {
+    "multiple_shares": 1,
+    "delete_attempt": 1,
+    "rename_attempt": 1,
+    "write_attempt": 1,
+    "frequent_connections": 1
+  },
+  "source_count": 1
+}

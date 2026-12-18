@@ -1,0 +1,34 @@
+{
+  "mode": "live",
+  "connections": 2,
+  "invalid_rows": 0,
+  "results": {
+    "done": 1,
+    "foreign": 1
+  },
+  "events": {
+    "offer": 1,
+    "session": 1,
+    "tree": 1,
+    "create": 1,
+    "read": 2,
+    "write": 1,
+    "close": 1,
+    "disconnect": 1,
+    "logoff": 1,
+    "foreign": 1
+  },
+  "actions": {
+    "negotiate": 1,
+    "guest": 1,
+    "tree_public": 1,
+    "open_budget": 1,
+    "read_budget": 2,
+    "write_budget_denied": 1,
+    "close": 1,
+    "disconnect": 1,
+    "logoff": 1
+  },
+  "alerts": {},
+  "source_count": 1
+}
