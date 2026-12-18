@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="865" viewBox="0 0 1200 865" font-family="Arial" text-anchor="middle">
+<rect x="10" y="8" width="570" height="114" rx="12" fill="#e6f6f2" stroke="#075e59" stroke-width="2"/>
+<text x="295.0" y="56" font-size="32" fill="#075e59" font-weight="700">LIVE · Сетевой клиент</text>
+<text x="295.0" y="100" font-size="28" fill="#075e59" font-weight="400">Подключение к ловушке по TCP</text>
+<rect x="10" y="180" width="570" height="114" rx="12" fill="#e6f6f2" stroke="#075e59" stroke-width="2"/>
+<text x="295.0" y="228" font-size="32" fill="#075e59" font-weight="700">Служба SMB2 · порт 1445</text>
+<text x="295.0" y="272" font-size="28" fill="#075e59" font-weight="400">Гость читает файл без права записи</text>
+<rect x="10" y="524" width="570" height="114" rx="12" fill="#e6f6f2" stroke="#075e59" stroke-width="2"/>
+<text x="295.0" y="572" font-size="32" fill="#075e59" font-weight="700">live.jsonl</text>
+<text x="295.0" y="616" font-size="28" fill="#075e59" font-weight="400">Одна запись на соединение</text>
+<path d="M295 125 V163" stroke="#075e59" stroke-width="4"/><path d="M295 177 L286 163 H304Z" fill="#075e59"/>
+<path d="M295 297 V335" stroke="#075e59" stroke-width="4"/><path d="M295 349 L286 335 H304Z" fill="#075e59"/>
+<path d="M295 469 V507" stroke="#075e59" stroke-width="4"/><path d="M295 521 L286 507 H304Z" fill="#075e59"/>
+<path d="M295 641 V679" stroke="#075e59" stroke-width="4"/><path d="M295 693 L286 679 H304Z" fill="#075e59"/>
+<path d="M252 177 V139" stroke="#075e59" stroke-width="4"/><path d="M252 125 L243 139 H261Z" fill="#075e59"/>
+<rect x="620" y="8" width="570" height="114" rx="12" fill="#eaf2fe" stroke="#204e86" stroke-width="2"/>
+<text x="905.0" y="56" font-size="32" fill="#204e86" font-weight="700">PCAP · Запись трафика</text>
+<text x="905.0" y="100" font-size="28" fill="#204e86" font-weight="400">Чтение файла без передачи в сеть</text>
+<rect x="620" y="180" width="570" height="114" rx="12" fill="#eaf2fe" stroke="#204e86" stroke-width="2"/>
+<text x="905.0" y="228" font-size="32" fill="#204e86" font-weight="700">Сборка потока · порт 445</text>
+<text x="905.0" y="272" font-size="28" fill="#204e86" font-weight="400">Запросы клиента в порядке TCP</text>
+<rect x="620" y="524" width="570" height="114" rx="12" fill="#eaf2fe" stroke="#204e86" stroke-width="2"/>
+<text x="905.0" y="572" font-size="32" fill="#204e86" font-weight="700">archive.jsonl</text>
+<text x="905.0" y="616" font-size="28" fill="#204e86" font-weight="400">Одна запись на поток с данными</text>
+<path d="M905 125 V163" stroke="#204e86" stroke-width="4"/><path d="M905 177 L896 163 H914Z" fill="#204e86"/>
+<path d="M905 297 V335" stroke="#204e86" stroke-width="4"/><path d="M905 349 L896 335 H914Z" fill="#204e86"/>
+<path d="M905 469 V507" stroke="#204e86" stroke-width="4"/><path d="M905 521 L896 507 H914Z" fill="#204e86"/>
+<path d="M905 641 V679" stroke="#204e86" stroke-width="4"/><path d="M905 693 L896 679 H914Z" fill="#204e86"/>
+<rect x="10" y="352" width="1180" height="114" rx="12" fill="#edf2f7" stroke="#183047" stroke-width="2"/>
+<text x="600.0" y="400" font-size="32" fill="#183047" font-weight="700">Общий анализатор запросов SMB · Monitor.inspect</text>
+<text x="600.0" y="444" font-size="28" fill="#183047" font-weight="400">Проверка заголовков, подсчёт событий и поиск признаков известных уязвимостей</text>
+<rect x="10" y="696" width="1180" height="114" rx="12" fill="#edf2f7" stroke="#183047" stroke-width="2"/>
+<text x="600.0" y="744" font-size="32" fill="#183047" font-weight="700">Сводка по выбранному журналу · --report</text>
+<text x="600.0" y="788" font-size="28" fill="#183047" font-weight="400">Адреса источников, результаты обработки, операции и предупреждения</text>
+</svg>

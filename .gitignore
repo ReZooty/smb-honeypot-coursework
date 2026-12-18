@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+logs/
+report/*
+!report/coursework.pdf
+!report/coursework.docx
+dist/
+NETWORK.md
+*.jsonl
+*.pcap
+*.pcapng
+*.cap
+*.zip
+*.env
+
